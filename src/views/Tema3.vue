@@ -60,7 +60,7 @@
         .col-xl
           AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
             .row(titulo="Nematodirus spp.").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Afecta principalmente el intestino delgado. Algunas especies tienen ciclos epidemiológicos particulares y pueden adquirir importancia en animales jóvenes. Las infecciones intensas pueden causar diarrea, pérdida de peso y deshidratación.
+              p.mb-3 Afecta principalmente al intestino delgado. Algunas especies tienen ciclos epidemiológicos particulares y pueden adquirir importancia en animales jóvenes. Las infecciones intensas pueden causar diarrea, pérdida de peso y deshidratación.
             .row(titulo="Strongyloides papillosus").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Puede afectar especialmente a los animales jóvenes. La transmisión puede ocurrir por ingestión de larvas o penetración cutánea, según la especie y las condiciones. Su importancia clínica debe valorarse junto con la edad, el manejo, la nutrición y los resultados diagnósticos.
             .row(titulo="Otros nematodos").ajuste-cajaAcordion.ajuste-vineta

@@ -118,7 +118,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Bienestar animal
-                  p.mb-0 Es el estado físico y mental del animal en relación con las condiciones en que vive y muere. En los sistemas productivos debe considerarse de manera integral con la sanidad, la alimentación, las instalaciones, el manejo, el transporte y los procedimientos realizados a los animales.
+                  p.mb-0 Es el estado físico y mental del animal en relación con las condiciones en que vive y muere. En los sistemas productivos debe considerarse de manera integral la sanidad, la alimentación, las instalaciones, el manejo, el transporte y los procedimientos realizados a los animales.
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img14.png', alt='' style="max-width: 500px").m-auto
@@ -295,7 +295,7 @@
                   img(src='@/assets/curso/temas/t1/img24.png', alt="" ).m-auto
               h4.text-center Animales jóvenes
               .box___card_sinbordes_p
-                p.mb-0.text-center Durante el crecimiento y el levante adquiere mayor importancia la vigilancia parasitaria, nutricional y respiratoria. El seguimiento debe considerar las condiciones sanitarias que puedan afectar el desarrollo y el estado general de los animales.
+                p.mb-0.text-center Durante el crecimiento y el levante, adquiere mayor importancia la vigilancia parasitaria, nutricional y respiratoria. El seguimiento debe considerar las condiciones sanitarias que puedan afectar el desarrollo y el estado general de los animales.
         .col-xl-4.col-md-9(data-aos="fade-left")
           .box___card_sinbordes.h-100.color___1
             .row.justify-content-center.mb-3
@@ -347,7 +347,7 @@
               .col-7
                 figure.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t1/img26.svg', alt="" style="max-width: 90px").m-auto
-              h4.mb-0.text-center Especie y catagoría animal para las cuales está indicado.
+              h4.mb-0.text-center Especie y categoría animal para las cuales está indicado.
         .col-xl-3.col-md-9(data-aos="zoom-in")
           .card___icon.h-100
             .row.justify-content-center.mb-3
@@ -783,7 +783,7 @@
             .row(titulo="Durante el parto y el período neonatal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Vigilar a la madre y a la cría; comprobar que la cría respire, se incorpore y tenga acceso al calostro; revisar el ombligo y mantener la higiene. Identificar signos de diarrea, hipotermia, debilidad o dificultad respiratoria, y registrar nacimientos, mortalidad y tratamientos.
             .row(titulo="Durante el levante, crecimiento y engorde").ajuste-cajaAcordion.ajuste-vineta
-              p.mb-3 Controlar el peso o los indicadores de crecimiento, la condición corporal y el consumo de alimento. Evaluar signos de parasitosis, revisar la locomoción y las pezuñas, mantener las instalaciones secas y seguras, y comprobar la calidad y disponibilidad del agua.
+              p.mb-3 Controlar el peso o los indicadores de crecimiento, la condición corporal y el consumo de alimento. Evaluar signos de parasitosis, revisar la locomoción y las pezuñas, mantener las instalaciones secas y seguras; y comprobar la calidad y disponibilidad del agua.
             .row(titulo="Antes de la movilización o comercialización").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Verificar la identificación, la documentación y los requisitos sanitarios aplicables, así como la aptitud de los animales para el traslado. Confirmar los tiempos de retiro de los medicamentos administrados y preparar el transporte para reducir el estrés y las lesiones.
       p.mb-0 El plan debe actualizarse de acuerdo con los eventos sanitarios registrados y las condiciones de cada etapa productiva.
