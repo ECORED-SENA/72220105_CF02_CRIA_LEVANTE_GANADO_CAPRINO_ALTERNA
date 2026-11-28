@@ -224,7 +224,7 @@
       p.mb-5 A continuación, se presenta un video sobre los componentes fundamentales del plan sanitario del rebaño, destacando las actividades de prevención, vigilancia y control de enfermedades, así como las medidas necesarias para garantizar la salud, el bienestar animal y el adecuado manejo sanitario del sistema productivo.
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/XNXM9YEjHpU" title="Componentes del plan sanitario del rebaño" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption.fit___figcaption-video Video. Componentes del plan sanitario del rebaño
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto

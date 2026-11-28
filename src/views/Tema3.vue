@@ -605,7 +605,19 @@
                     span 4
                   | 
                   p.fit--p-ol.mb-0 Realizar seguimiento: Revisar diariamente al animal hasta su recuperación, registrar el caso y aplicar medidas para prevenir nuevos casos en el lote.
-      p.mb-0 El seguimiento debe mantenerse hasta la recuperación del animal y la corrección de las condiciones que favorecieron la aparición de la miasis.
+      p.mb-5 El seguimiento debe mantenerse hasta la recuperación del animal y la corrección de las condiciones que favorecieron la aparición de la miasis.
+      .call___to_action.mb-0(data-aos="flip-up")
+        .row.align-items-center
+          .col-xl-auto.mb-4.mb-lg-0(data-aos="fade-right")
+            figure
+              img(src='@/assets/curso/temas/t3/img39.svg', alt='' style="max-width: 85px").m-auto
+          .col-xl.mb-4.mb-lg-0
+            h4 Reproducción, mejoramiento genético y manejo sanitario en caprinos
+            p.mb-0 Los invitamos a consultar el documento: Reproducción, mejoramiento genético y manejo sanitario en caprinos, en el que podrán profundizar en los fundamentos de la reproducción caprina, la selección de reproductores, las estrategias de mejoramiento genético y la integración del manejo sanitario y reproductivo.
+          .col-xl-2
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Reproduccion_genetico_caprinos.pdf')" target="_blank" type="application/pdf")
+              span Descargar
+              i.fas.fa-file-download
 
 </template>
 
