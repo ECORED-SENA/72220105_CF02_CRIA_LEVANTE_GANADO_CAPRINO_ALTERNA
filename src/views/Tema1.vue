@@ -194,8 +194,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t1/img20.png", alt="" style="width: 300px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Caracterización del rebaño").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Comprende el número de animales, las especies, las razas o cruces, las categorías productivas y el origen de los ejemplares. Esta información permite reconocer la composición de la población animal y sus necesidades sanitarias particulares.
                 .row(titulo="Condiciones del sistema productivo").ajuste-cajaAcordion.ajuste-vineta
@@ -203,8 +203,8 @@
                 .row(titulo="Antecedentes sanitarios").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Comprenden la mortalidad histórica, los abortos, las enfermedades frecuentes, los tratamientos utilizados, los problemas podales y la presencia de parásitos. Estos antecedentes permiten reconocer problemas recurrentes y orientar las medidas preventivas.
           .row.align-items-center.mb-5
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Información diagnóstica y preventiva").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Incluye los resultados de laboratorio y los antecedentes de vacunación del rebaño. Estos datos contribuyen a establecer las actividades de vigilancia, prevención y control de acuerdo con la condición sanitaria de los animales.
                 .row(titulo="Movilización e ingreso de animales").ajuste-cajaAcordion.ajuste-vineta
@@ -551,8 +551,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img41.png", alt="" style="width: 330px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Control de ingreso de animales").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Antes de incorporar animales, se deben revisar su procedencia, identificación, condición sanitaria, antecedentes de vacunación y tratamientos. Los animales nuevos deben permanecer en una zona de cuarentena separada del rebaño residente. La duración de este período y las pruebas necesarias se definen según el riesgo y la orientación veterinaria.
             .row(titulo="Control de personas y visitantes").ajuste-cajaAcordion.ajuste-vineta
@@ -562,8 +562,8 @@
             .row(titulo="Agua y alimentación").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Las fuentes de agua deben protegerse de la contaminación y los bebederos deben mantenerse limpios. Los alimentos deben almacenarse en lugares protegidos de la humedad, las plagas y otros animales. Los comederos deben mantenerse libres de contaminación con estiércol y tierra.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Manejo de estiércol, residuos y cadáveres").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 El estiércol debe manejarse para reducir el contacto con los animales y evitar la contaminación de las fuentes de agua. Los cadáveres deben retirarse oportunamente y disponerse conforme a las disposiciones aplicables. Las agujas, jeringas, frascos y demás residuos de los procedimientos sanitarios deben manejarse de forma segura.
             .row(titulo="Control de plagas y animales externos").ajuste-cajaAcordion.ajuste-vineta
@@ -595,37 +595,49 @@
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img44.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Ingreso de animales
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Ingreso de animales
                   p.mb-0.text-center Selección de origen, revisión sanitaria, cuarentena, evaluación e incorporación al rebaño.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img45.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Ingreso de personas
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Ingreso de personas
                   p.mb-0.text-center Punto de acceso, medidas de higiene, uso de ropa y botas adecuadas y acceso controlado.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img46.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Ingreso de vehículos
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Ingreso de vehículos
                   p.mb-0.text-center Zona definida, limpieza cuando corresponda, circulación restringida y salida controlada.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img47.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Atención de animales enfermos
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Atención de animales enfermos
                   p.mb-0.text-center Detección, identificación, aislamiento, evaluación y manejo según el diagnóstico.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img48.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Limpieza de instalaciones
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Limpieza de instalaciones
                   p.mb-0.text-center Retiro de materia orgánica, lavado, desinfección, secado y reutilización.
                 .tarjeta.color-acento-botones.p-4
                   .row.justify-content-center.mb-3
                     .col-8
                       img(src='@/assets/curso/temas/t1/img49.svg' style="max-width: 90px").m-auto
-                  h4.mb-3.estilo-text Manejo de residuos y cadáveres
+                  .row.bg-c1
+                    .col-12
+                      h4.mb-3.estilo-text Manejo de residuos y cadáveres
                   p.mb-0.text-center Retiro, almacenamiento temporal seguro cuando corresponda y disposición conforme a los requisitos aplicables.
       p.mb-0 Estas secuencias deben incorporarse a los procedimientos habituales de la explotación.
       Separador
@@ -734,8 +746,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img59.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Vigilancia sanitaria diaria").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Antes de mover o manipular intensamente a los animales, se deben revisar su comportamiento, apetito, consumo de agua, marcha, postura, condición corporal, respiración, secreciones, piel, pelo o lana, presencia de diarrea, inflamaciones, heridas y eventos de mortalidad. Un animal que se aparta del grupo, deja de comer o presenta cojera requiere atención.
             .row(titulo="Cuarentena de animales nuevos").ajuste-cajaAcordion.ajuste-vineta
@@ -745,8 +757,8 @@
             .row(titulo="Limpieza y desinfección de instalaciones").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Los corrales, las áreas de alojamiento, las parideras, las salas de ordeño y los equipos deben mantenerse libres de acumulaciones de estiércol y humedad. La limpieza física debe realizarse antes de aplicar el desinfectante, respetando las indicaciones del fabricante. Se requiere especial atención en las áreas destinadas a los neonatos.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Bienestar animal y manejo humanitario").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se debe garantizar acceso suficiente a agua y alimento, descanso, protección ambiental, ventilación, iluminación, espacio e instalaciones seguras. El manejo debe respetar el comportamiento gregario de los pequeños rumiantes y evitar golpes, gritos, movimientos bruscos, dolor y lesiones innecesarias. Los procedimientos que puedan causar dolor deben realizarse con técnicas apropiadas y orientación profesional.
             .row(titulo="Transporte y movilización").ajuste-cajaAcordion.ajuste-vineta
@@ -774,8 +786,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img62.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Antes del inicio del ciclo productivo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Actualizar el inventario y la identificación del rebaño; revisar antecedentes de mortalidad, abortos, tratamientos, cojeras y enfermedades; verificar instalaciones, comederos, bebederos y almacenamiento de insumos. También se deben definir las áreas de cuarentena y aislamiento, actualizar los contactos del médico veterinario y del ICA, y programar las actividades de vacunación y vigilancia parasitaria y reproductiva según el riesgo.
             .row(titulo="Durante la reproducción y gestación").ajuste-cajaAcordion.ajuste-vineta

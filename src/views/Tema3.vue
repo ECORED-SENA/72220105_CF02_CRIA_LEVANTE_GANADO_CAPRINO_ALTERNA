@@ -46,8 +46,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img3.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Haemonchus contortus").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Es un nematodo hematófago del abomaso y uno de los parásitos de mayor importancia en ovinos y caprinos, especialmente donde las condiciones ambientales favorecen su desarrollo. Una carga elevada puede causar anemia, palidez de mucosas, debilidad, pérdida rápida de condición corporal, edema submandibular y muerte. La escala FAMACHA ayuda a valorar la anemia asociada principalmente con este parásito, pero no identifica por sí sola la especie ni sustituye la evaluación clínica, el examen coproparasitológico o el criterio veterinario. En Colombia se ha documentado resistencia de H. contortus a varias familias de antihelmínticos; en una explotación de Antioquia se encontró resistencia múltiple y predominio de este parásito en cultivos larvarios.
             .row(titulo="Trichostrongylus spp.").ajuste-cajaAcordion.ajuste-vineta
@@ -57,8 +57,8 @@
             .row(titulo="Oesophagostomum spp.").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Afecta el intestino grueso y puede producir enteritis, diarrea y pérdida de condición corporal. Sus larvas presentan una fase de desarrollo en el ambiente y pueden contribuir a la contaminación de los potreros.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Nematodirus spp.").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Afecta principalmente al intestino delgado. Algunas especies tienen ciclos epidemiológicos particulares y pueden adquirir importancia en animales jóvenes. Las infecciones intensas pueden causar diarrea, pérdida de peso y deshidratación.
             .row(titulo="Strongyloides papillosus").ajuste-cajaAcordion.ajuste-vineta
@@ -281,8 +281,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img26.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Manejo de potreros").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Evitar el sobrepastoreo y el exceso de carga animal; establecer descansos apropiados según el clima, la especie parasitaria y el sistema productivo; reducir el pastoreo permanente en áreas altamente contaminadas y manejar las categorías susceptibles, especialmente los animales jóvenes, de acuerdo con el riesgo. Utilizar rotaciones planificadas, teniendo presente que la rotación por sí sola no garantiza la eliminación de larvas. Mantener el drenaje de áreas húmedas cuando sea técnicamente posible y evitar la acumulación de materia orgánica alrededor de las instalaciones.
             .row(titulo="Manejo nutricional").ajuste-cajaAcordion.ajuste-vineta
@@ -290,8 +290,8 @@
             .row(titulo="Cuarentena y nuevos ingresos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Aplicar un protocolo que considere identificación, procedencia, historial de tratamientos y riesgo parasitario. No se debe administrar automáticamente un antiparasitario a todo animal nuevo: el ingreso debe incluir evaluación y diagnóstico cuando sea necesario.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Tratamiento selectivo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Intervenir principalmente a los animales que presentan riesgo clínico o productivo, en lugar de tratar automáticamente a todo el rebaño. En haemoncosis, FAMACHA puede apoyar la selección de animales con anemia dentro de un programa supervisado.
             .row(titulo="Refugia parasitaria").ajuste-cajaAcordion.ajuste-vineta
@@ -537,74 +537,74 @@
         h2 3.7 Protocolos modelo para formación
       p.mb-5 Los siguientes protocolos organizan las actividades de evaluación e intervención ante tres situaciones sanitarias relacionadas con el parasitismo.
       .row.justify-content-center.mb-5
-        .col-xl-10
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in")
+        .col-xl-10(data-aos="zoom-in")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Protocolo A. Sospecha de haemoncosis").ajuste-cajaAcordion.ajuste-vineta
               ol.lista-ol--cuadro.mb-3
                 li.d-flex
                   .lista-ol--cuadro__vineta
                     span 1
                   | 
-                  p.fit--p-ol.mb-0 Evaluar: Examinar las mucosas y la condición corporal, aplicar FAMACHA si el personal está capacitado e identificar edema submandibular y debilidad.
+                  p.fit--p-ol.mb-0 Evaluar: examinar las mucosas y la condición corporal, aplicar FAMACHA si el personal está capacitado e identificar edema submandibular y debilidad.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 2
                   | 
-                  p.fit--p-ol.mb-0 Diagnosticar: Tomar muestras fecales de animales representativos cuando esté indicado y evaluar la carga parasitaria y los antecedentes de tratamientos.
+                  p.fit--p-ol.mb-0 Diagnosticar: tomar muestras fecales de animales representativos cuando esté indicado y evaluar la carga parasitaria y los antecedentes de tratamientos.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 3
                   | 
-                  p.fit--p-ol.mb-0 Intervenir: Seleccionar los animales que requieren tratamiento y utilizar un antihelmíntico registrado, elegido mediante criterio profesional.
+                  p.fit--p-ol.mb-0 Intervenir: seleccionar los animales que requieren tratamiento y utilizar un antihelmíntico registrado, elegido mediante criterio profesional.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 4
                   | 
-                  p.fit--p-ol.mb-0 Registrar y reevaluar: Registrar el tratamiento y el tiempo de retiro. Evaluar su eficacia e investigar resistencia o reinfección antes de repetirlo si existe una falla.
+                  p.fit--p-ol.mb-0 Registrar y reevaluar: registrar el tratamiento y el tiempo de retiro. Evaluar su eficacia e investigar resistencia o reinfección antes de repetirlo si existe una falla.
             .row(titulo="Protocolo B. Sospecha de coccidiosis en cabritos o corderos").ajuste-cajaAcordion.ajuste-vineta
               ol.lista-ol--cuadro.mb-3
                 li.d-flex
                   .lista-ol--cuadro__vineta
                     span 1
                   | 
-                  p.fit--p-ol.mb-0 Evaluar: Identificar la edad y el grupo afectado; examinar la diarrea, la deshidratación, el apetito y la condición corporal.
+                  p.fit--p-ol.mb-0 Evaluar: identificar la edad y el grupo afectado; examinar la diarrea, la deshidratación, el apetito y la condición corporal.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 2
                   | 
-                  p.fit--p-ol.mb-0 Revisar el manejo: Examinar la higiene de los corrales, la densidad animal, los comederos y los bebederos.
+                  p.fit--p-ol.mb-0 Revisar el manejo: examinar la higiene de los corrales, la densidad animal, los comederos y los bebederos.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 3
                   | 
-                  p.fit--p-ol.mb-0 Diagnosticar: Realizar el examen coproparasitario cuando esté indicado y diferenciar la presencia de ooquistes de la enfermedad clínica.
+                  p.fit--p-ol.mb-0 Diagnosticar: realizar el examen coproparasitario cuando esté indicado y diferenciar la presencia de ooquistes de la enfermedad clínica.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 4
                   | 
-                  p.fit--p-ol.mb-0 Intervenir y prevenir: Reducir la contaminación fecal, aplicar tratamiento específico únicamente por indicación veterinaria y corregir los factores predisponentes en los grupos jóvenes.
+                  p.fit--p-ol.mb-0 Intervenir y prevenir: reducir la contaminación fecal, aplicar tratamiento específico únicamente por indicación veterinaria y corregir los factores predisponentes en los grupos jóvenes.
             .row(titulo="Protocolo C. Miasis").ajuste-cajaAcordion.ajuste-vineta
               ol.lista-ol--cuadro.mb-3
                 li.d-flex
                   .lista-ol--cuadro__vineta
                     span 1
                   | 
-                  p.fit--p-ol.mb-0 Evaluar: Separar y contener al animal de forma segura; examinar la extensión de la lesión y su estado general.
+                  p.fit--p-ol.mb-0 Evaluar: separar y contener al animal de forma segura; examinar la extensión de la lesión y su estado general.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 2
                   | 
-                  p.fit--p-ol.mb-0 Tratar: Eliminar las larvas mediante un procedimiento adecuado, limpiar la herida y aplicar el tratamiento autorizado según indicación profesional.
+                  p.fit--p-ol.mb-0 Tratar: eliminar las larvas mediante un procedimiento adecuado, limpiar la herida y aplicar el tratamiento autorizado según indicación profesional.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 3
                   | 
-                  p.fit--p-ol.mb-0 Prevenir: Controlar los factores predisponentes, como heridas, suciedad, procedimientos, humedad o manejo deficiente.
+                  p.fit--p-ol.mb-0 Prevenir: controlar los factores predisponentes, como heridas, suciedad, procedimientos, humedad o manejo deficiente.
                 li.d-flex 
                   .lista-ol--cuadro__vineta
                     span 4
                   | 
-                  p.fit--p-ol.mb-0 Realizar seguimiento: Revisar diariamente al animal hasta su recuperación, registrar el caso y aplicar medidas para prevenir nuevos casos en el lote.
+                  p.fit--p-ol.mb-0 Realizar seguimiento: revisar diariamente al animal hasta su recuperación, registrar el caso y aplicar medidas para prevenir nuevos casos en el lote.
       p.mb-5 El seguimiento debe mantenerse hasta la recuperación del animal y la corrección de las condiciones que favorecieron la aparición de la miasis.
       .call___to_action.mb-0(data-aos="flip-up")
         .row.align-items-center
@@ -613,9 +613,9 @@
               img(src='@/assets/curso/temas/t3/img39.svg', alt='' style="max-width: 85px").m-auto
           .col-xl.mb-4.mb-lg-0
             h4 Reproducción, mejoramiento genético y manejo sanitario en caprinos
-            p.mb-0 Los invitamos a consultar el documento: Reproducción, mejoramiento genético y manejo sanitario en caprinos, en el que podrán profundizar en los fundamentos de la reproducción caprina, la selección de reproductores, las estrategias de mejoramiento genético y la integración del manejo sanitario y reproductivo.
+            p.mb-0 Los invitamos a consultar el documento: reproducción, mejoramiento genético y manejo sanitario en caprinos, en el que podrán profundizar en los fundamentos de la reproducción caprina, la selección de reproductores, las estrategias de mejoramiento genético y la integración del manejo sanitario y reproductivo.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Reproduccion_genetico_caprinos.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_01_Reproduccion_genetico_caprinos.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

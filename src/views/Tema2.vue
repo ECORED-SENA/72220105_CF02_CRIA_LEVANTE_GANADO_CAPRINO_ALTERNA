@@ -28,8 +28,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img2.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Vacuna").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Producto biológico diseñado para estimular una respuesta inmunitaria específica frente a uno o varios agentes infecciosos o sus componentes. Prepara al sistema inmunitario para responder con mayor rapidez y eficacia ante una exposición posterior. Según el agente, el producto, la vía de aplicación y la respuesta individual, puede reducir la probabilidad de enfermedad clínica, la gravedad de los signos, la eliminación del agente o su circulación en la población; no necesariamente evita la infección.
             .row(titulo="Inmunización").ajuste-cajaAcordion.ajuste-vineta
@@ -39,8 +39,8 @@
             .row(titulo="Inmunización pasiva").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se produce cuando el animal recibe anticuerpos ya formados. En corderos y cabritos, el ejemplo principal es la transferencia de inmunidad mediante la ingestión adecuada de calostro de buena calidad durante las primeras horas de vida. Esta protección es temporal: los anticuerpos maternos disminuyen progresivamente y pueden interferir con la respuesta a algunas vacunas. La edad de vacunación debe definirse según la ficha técnica y el criterio veterinario.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Antígeno y anticuerpo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Un antígeno es una estructura reconocida por el sistema inmunitario que puede desencadenar una respuesta específica; puede proceder de un microorganismo completo, una proteína, una toxina modificada o una fracción del agente. Un anticuerpo es una proteína producida por células inmunitarias que reconoce estructuras específicas del antígeno. Su presencia no garantiza protección completa, pues esta también depende de la concentración y el tipo de anticuerpo, la inmunidad celular y otros factores.
             .row(titulo="Adyuvantes").ajuste-cajaAcordion.ajuste-vineta
@@ -183,8 +183,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img15.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Preparación del producto").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Leer la etiqueta y la ficha técnica; confirmar especie, edad, dosis, vía, frecuencia y condiciones especiales. Revisar el aspecto del producto cuando corresponda y descartar los envases vencidos, deteriorados o sin identificación. Preparar únicamente la cantidad que pueda utilizarse dentro del período indicado después de abrir o reconstituir el producto.
             .row(titulo="Material y manipulación").ajuste-cajaAcordion.ajuste-vineta
@@ -269,8 +269,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img19.png", alt="" style="width: 300px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Identificación del riesgo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Determinar si la enfermedad está presente en la región o ha ocurrido en el predio; si ingresan animales nuevos o existe contacto con otros rebaños; si se participa en ferias o concentraciones, y qué enfermedades generan pérdidas importantes. También se deben considerar el sistema productivo, la edad, la gestación, el destino de la producción y la disponibilidad de vacunas registradas para la especie en Colombia.
             .row(titulo="Componente oficial").ajuste-cajaAcordion.ajuste-vineta
@@ -396,8 +396,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img31.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Inicio del ciclo productivo").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Revisar antecedentes, enfermedades del predio, inventario y situación epidemiológica. Verificar qué vacunas están indicadas y registradas para la especie.
             .row(titulo="Antes de la reproducción").ajuste-cajaAcordion.ajuste-vineta
@@ -407,8 +407,8 @@
             .row(titulo="Período neonatal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Priorizar el consumo de calostro, la higiene y la vigilancia sanitaria. No asumir que una vacuna neonatal es necesaria o eficaz sin revisar la edad mínima, la interferencia de anticuerpos maternos y la ficha técnica.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Destete").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Revisar los antecedentes de vacunación y completar las dosis iniciales o los refuerzos indicados por el producto.
             .row(titulo="Antes de la movilización o participación en eventos").ajuste-cajaAcordion.ajuste-vineta
@@ -602,8 +602,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img46.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="«Todas las enfermedades de control oficial se previenen vacunando»").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 La estrategia depende de cada enfermedad y de la especie. En ovinos y caprinos, el ICA contempla vigilancia, control de movilización, registro, diagnóstico, saneamiento y vacunación estratégica únicamente cuando corresponda.
             .row(titulo="«La vacuna de bovinos contra fiebre aftosa se aplica también a las cabras»").ajuste-cajaAcordion.ajuste-vineta
@@ -613,8 +613,8 @@
             .row(titulo="«Puedo congelar la vacuna para conservarla más tiempo»").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Si la etiqueta exige refrigeración sin congelación, esta debe evitarse porque puede comprometer la calidad del producto.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="«Puedo mezclar varias vacunas en la misma jeringa»").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Solo está permitido cuando el fabricante lo autoriza expresamente. Una mezcla no autorizada puede alterar la estabilidad o la seguridad de los productos.
             .row(titulo="«Puedo vacunar animales enfermos para que se recuperen»").ajuste-cajaAcordion.ajuste-vineta
